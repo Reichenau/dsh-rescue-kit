@@ -2,6 +2,10 @@
 
 > 非官方工具，与 DeepSeek 官方无关。Unofficial tool, not affiliated with DeepSeek.
 
+[![tests](https://github.com/Reichenau/dsh-rescue-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/Reichenau/dsh-rescue-kit/actions/workflows/tests.yml)
+
+> 维护中 · 最近一次复检：2026-12-08，DSH 0.2.2-rc.3，23/23 通过。
+
 **简体中文** · [English](README.en.md) · 完整文档 [中文全文](README.zh-CN.md) / [English full](README.en.md)
 
 ---
